@@ -1,0 +1,181 @@
+{
+  "domain": "medanyoungcctv.id",
+  "timestamp": "2026-07-03T20:34:08.326473",
+  "phases": {
+    "platform_detection": {
+      "domain": "medanyoungcctv.id",
+      "platform": "magento",
+      "confidence": 50,
+      "detection_methods": [
+        "html",
+        "urls"
+      ],
+      "version_hints": [
+        "Server: Vercel"
+      ],
+      "technologies": [
+        "vercel"
+      ],
+      "raw_data": {
+        "headers": {
+          "Access-Control-Allow-Origin": "*",
+          "Age": "111647",
+          "Cache-Control": "public, max-age=0, must-revalidate",
+          "Content-Disposition": "inline",
+          "Content-Encoding": "gzip",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Fri, 03 Jul 2026 13:34:09 GMT",
+          "Etag": "W/\"104f6bcc9fab53da83d6bdb06db869ef\"",
+          "Last-Modified": "Thu, 02 Jul 2026 06:33:21 GMT",
+          "Server": "Vercel",
+          "Strict-Transport-Security": "max-age=63072000",
+          "X-Vercel-Cache": "HIT",
+          "X-Vercel-Id": "sin1::cdv4s-1783085649282-8cdd6d6c0c0f",
+          "Transfer-Encoding": "chunked"
+        },
+        "html_sample": "<!doctype html>\n<html lang=\"id\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n\n    <!-- SEO -->\n    <title>Jasa Pasang CCTV Medan &amp; Instalasi Jaringan Terpercaya - MyCCTV</title>\n    <meta name=\"description\" content=\"MyCCTV menyediakan jasa pasang CCTV Medan terbaik dengan teknologi AI &amp; instalasi jaringan WiFi cepat. Konsultasi GRATIS sekarang!\" />\n    <meta name=\"keywords\" content=\"Jasa Pasang CCTV Medan, CCTV Medan, Toko CCTV Medan, Instalasi Jaringan Medan, WiFi Kantor Medan, Fiber Optic Medan, Pasang CCTV Medan Murah, Paket CCTV Hikvision Medan, Teknisi Jaringan Medan\" />\n    <meta name=\"robots\" content=\"index, follow\" />\n    <link rel=\"canonical\" href=\"https://mycctv.id\" />\n\n    <!-- Open Graph -->\n    <meta property=\"og:title\" content=\"Jasa Pasang CCTV Medan &amp; Jaringan Terpercaya - MyCCTV\" />\n    <meta property=\"og:description\" content=\"MyCCTV menyediakan jasa pasang CCTV Medan terbaik dengan teknologi AI &amp; instalasi jaringan WiFi cepat. Konsultasi GRATIS sekarang!\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:url\" content=\"https://mycctv.id\" />\n\n    <!-- Favicon -->\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n\n    <!-- Fonts -->\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n    <link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\" />\n\n    <!-- Schema Markup JSON-LD -->\n    <script type=\"application/ld+json\">\n      {\n        \"@context\": \"https://schema.org\",\n        \"@graph\": [\n          {\n            \"@type\": \"LocalBusiness\",\n            \"@id\": \"https://mycctv.id/#localbusiness\",\n            \"name\": \"MyCCTV\",\n            \"image\": \"https://mycctv.id/hero_bg.png\",\n            \"telephone\": \"+6281234567890\",\n            \"email\": \"info@mycctv.id\",\n            \"url\": \"https://mycctv.id\",\n            \"address\": {\n              \"@type\": \"PostalAddress\",\n              \"streetAddress\": \"Jl. Contoh No. 123\",\n              \"addressLocality\": \"Medan\",\n              \"addressRegion\": \"Sumatera Utara\",\n              \"postalCode\": \"20111\",\n              \"addressCountry\": \"ID\"\n            },\n            \"geo\": {\n              \"@type\": \"GeoCoordinates\",\n              \"latitude\": 3.5952,\n              \"longitude\": 98.6722\n            },\n            \"openingHoursSpecification\": {\n              \"@type\": \"OpeningHoursSpecification\",\n              \"dayOfWeek\": [\n                \"Monday\",\n                \"Tuesday\",\n                \"Wednesday\",\n                \"Thursday\",\n                \"Friday\",\n                \"Saturday\",\n                \"Sunday\"\n              ],\n              \"opens\": \"00:00\",\n              \"closes\": \"23:59\"\n            },\n            \"priceRange\": \"$$\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"@id\": \"https://mycctv.id/#cctv-service\",\n            \"name\": \"Jasa Pasang CCTV Medan\",\n            \"provider\": {\n              \"@id\": \"https://mycctv.id/#localbusiness\"\n            },\n            \"serviceType\": \"Security System Installation\",\n            \"areaServed\": {\n              \"@type\": \"AdministrativeArea\",\n              \"name\": \"Medan\"\n            },\n            \"description\": \"Jasa pasang CCTV Medan terbaik dengan teknologi AI & night vision berwarna.\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"@id\": \"https://mycctv.id/#network-service\",\n            \"name\": \"Instalasi Jaringan Medan\",\n            \"provider\": {\n              \"@id\": \"https://mycctv.id/#localbusiness\"\n            },\n            \"serviceType\": \"Network Infrastructure Setup\",\n            \"areaServed\": {\n              \"@type\": \"AdministrativeArea\",\n              \"name\": \"Medan\"\n            },\n            \"description\": \"Instalasi jaringan internet WiFi cepat, router MikroTik/Ruijie, dan fiber optic di Medan.\"\n          }\n        ]\n      }\n    </script>\n    <script type=\"module\" crossorigin src=\"/assets/index-V6Z3nxMD.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-shaders-Dok3NFYk.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-react-PPP8LqUQ.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-CxCrj0fc.css\">\n  </head>\n  <body>\n    <div id=\"root\"></div>\n  </body>\n</html>\n"
+      }
+    },
+    "mismatch_analysis": {
+      "platform": "magento",
+      "detected_functionality": [],
+      "detected_paths": [],
+      "mismatch_score": 85,
+      "risk_level": "CRITICAL",
+      "recommendations": [
+        "🔴 CRITICAL: Migrasi dari Magento ke static site generator (Next.js, Hugo, Jekyll)",
+        "🔴 Remove unused Magento modules untuk reduce attack surface",
+        "🔴 Hapus/secure admin panel jika tidak diperlukan (/admin)",
+        "🔴 Reduce hosting costs - Magento overkill untuk brochure site",
+        "🟠 Remove e-commerce functionality jika tidak digunakan"
+      ],
+      "attack_vectors": [
+        "Admin panel takeover (/admin, /admin123) - default credentials",
+        "Magento SQL injection via product catalog",
+        "File disclosure via media upload functionality",
+        "Configuration file access (/app/etc/env.php)",
+        "Unprotected GraphQL API (/graphql introspection)"
+      ],
+      "routing_type": "catch-all"
+    },
+    "smart_exploitation": {
+      "exploits": [
+        {
+          "name": "Magento Config File Disclosure",
+          "target": "https://medanyoungcctv.id/app/etc/env.php",
+          "success": true,
+          "impact": "HIGH",
+          "description": "Configuration file accessible without authentication"
+        },
+        {
+          "name": "Magento Config File Disclosure",
+          "target": "https://medanyoungcctv.id/pub/errors/local.xml",
+          "success": true,
+          "impact": "HIGH",
+          "description": "Configuration file accessible without authentication"
+        },
+        {
+          "name": "Magento Config File Disclosure",
+          "target": "https://medanyoungcctv.id/var/backups/",
+          "success": true,
+          "impact": "HIGH",
+          "description": "Configuration file accessible without authentication"
+        },
+        {
+          "name": "Magento Config File Disclosure",
+          "target": "https://medanyoungcctv.id/var/export/",
+          "success": true,
+          "impact": "HIGH",
+          "description": "Configuration file accessible without authentication"
+        }
+      ],
+      "total_executed": 4,
+      "successful": 4
+    }
+  },
+  "full_report": {
+    "metadata": {
+      "generated_at": "2026-07-03T20:34:42.672069",
+      "scanner_version": "1.0.0",
+      "target_domain": "medanyoungcctv.id",
+      "scan_duration": "N/A",
+      "report_id": "WSR-20260703-001"
+    },
+    "executive_summary": {
+      "text": "SECURITY ASSESSMENT REPORT\n==========================\n\nTarget: medanyoungcctv.id\nPlatform Detected: MAGENTO\nPlatform Mismatch Score: 85% (CRITICAL)\nScan Date: 2026-07-03\n\nKEY FINDINGS:\n- 4 successful exploitation attempts\n  • Magento Config File Disclosure (HIGH)\n  • Magento Config File Disclosure (HIGH)\n  • Magento Config File Disclosure (HIGH)\n- Critical platform mismatch detected\n- Using magento for simple website creates unnecessary risks\n\nOVERALL RISK LEVEL: CRITICAL",
+      "risk_level": "CRITICAL"
+    },
+    "technical_findings": [
+      {
+        "category": "Platform Detection",
+        "finding": "Platform: magento",
+        "confidence": "50%",
+        "details": "Detection methods: html, urls"
+      },
+      {
+        "category": "Platform Mismatch",
+        "finding": "Mismatch Score: 85%",
+        "severity": "CRITICAL",
+        "details": "Detected functionality: "
+      },
+      {
+        "category": "Exploitation",
+        "finding": "Magento Config File Disclosure",
+        "severity": "HIGH",
+        "details": "Configuration file accessible without authentication",
+        "target": "https://medanyoungcctv.id/app/etc/env.php"
+      },
+      {
+        "category": "Exploitation",
+        "finding": "Magento Config File Disclosure",
+        "severity": "HIGH",
+        "details": "Configuration file accessible without authentication",
+        "target": "https://medanyoungcctv.id/pub/errors/local.xml"
+      },
+      {
+        "category": "Exploitation",
+        "finding": "Magento Config File Disclosure",
+        "severity": "HIGH",
+        "details": "Configuration file accessible without authentication",
+        "target": "https://medanyoungcctv.id/var/backups/"
+      },
+      {
+        "category": "Exploitation",
+        "finding": "Magento Config File Disclosure",
+        "severity": "HIGH",
+        "details": "Configuration file accessible without authentication",
+        "target": "https://medanyoungcctv.id/var/export/"
+      }
+    ],
+    "risk_assessment": {
+      "cvss_score": 10.0,
+      "severity": "CRITICAL",
+      "factors": [
+        "Platform mismatch: 85%",
+        "Successful exploits: 4",
+        "Attack vectors: 5"
+      ]
+    },
+    "recommendations": [
+      "🔴 CRITICAL: Migrasi dari Magento ke static site generator (Next.js, Hugo, Jekyll)",
+      "🔴 Remove unused Magento modules untuk reduce attack surface",
+      "🔴 Hapus/secure admin panel jika tidak diperlukan (/admin)",
+      "🔴 Reduce hosting costs - Magento overkill untuk brochure site",
+      "🟠 Remove e-commerce functionality jika tidak digunakan",
+      "Implement Web Application Firewall (WAF)",
+      "Regularly update Magento core and extensions",
+      "Disable unused Magento modules",
+      "Implement strong admin password policies",
+      "Regular security audits by qualified professionals"
+    ],
+    "evidence": [
+      {
+        "type": "technologies_detected",
+        "data": [
+          "vercel"
+        ],
+        "description": "Technologies detected on the website"
+      }
+    ]
+  }
+}

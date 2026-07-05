@@ -1,0 +1,77 @@
+{
+  "domain": "smkneri1trowulan.sch.id",
+  "timestamp": "2026-07-03T21:42:29.562939",
+  "phases": {
+    "platform_detection": {
+      "domain": "smkneri1trowulan.sch.id",
+      "platform": "unknown",
+      "confidence": 0,
+      "detection_methods": [],
+      "version_hints": [],
+      "technologies": [],
+      "raw_data": {
+        "headers": {},
+        "html_sample": ""
+      }
+    },
+    "mismatch_analysis": {
+      "platform": "unknown",
+      "detected_functionality": [],
+      "detected_paths": [],
+      "mismatch_score": 50,
+      "risk_level": "MEDIUM",
+      "recommendations": [],
+      "attack_vectors": [],
+      "routing_type": "normal"
+    },
+    "smart_exploitation": {
+      "exploits": [],
+      "total_executed": 0,
+      "successful": 0
+    }
+  },
+  "full_report": {
+    "metadata": {
+      "generated_at": "2026-07-03T21:42:29.792496",
+      "scanner_version": "1.0.0",
+      "target_domain": "smkneri1trowulan.sch.id",
+      "scan_duration": "N/A",
+      "report_id": "WSR-20260703-001"
+    },
+    "executive_summary": {
+      "text": "SECURITY ASSESSMENT REPORT\n==========================\n\nTarget: smkneri1trowulan.sch.id\nPlatform Detected: UNKNOWN\nPlatform Mismatch Score: 50% (MEDIUM)\nScan Date: 2026-07-03\n\nKEY FINDINGS:\n\nOVERALL RISK LEVEL: MEDIUM",
+      "risk_level": "MEDIUM"
+    },
+    "technical_findings": [
+      {
+        "category": "Platform Detection",
+        "finding": "Platform: unknown",
+        "confidence": "0%",
+        "details": "Detection methods: "
+      },
+      {
+        "category": "Platform Mismatch",
+        "finding": "Mismatch Score: 50%",
+        "severity": "MEDIUM",
+        "details": "Detected functionality: "
+      }
+    ],
+    "risk_assessment": {
+      "cvss_score": 5.0,
+      "severity": "MEDIUM",
+      "factors": [
+        "Platform mismatch: 50%",
+        "Successful exploits: 0",
+        "Attack vectors: 0"
+      ]
+    },
+    "recommendations": [
+      "Implement HTTPS with proper SSL/TLS configuration",
+      "Regular vulnerability scanning and penetration testing",
+      "Security awareness training for staff",
+      "Incident response plan preparation",
+      "Monitor security advisories for used technologies"
+    ],
+    "evidence": []
+  }
+}
